@@ -3,7 +3,8 @@
 Phần mềm làm **video và ảnh hàng loạt** bằng tài khoản Muse cho **Windows** và **Mac** (chip Apple). Miễn phí, làm cho người Việt.
 
 Dán danh sách prompt, iMuse chia việc cho nhiều tài khoản chạy song song, tự tải video về máy, giữ nguyên mặt nhân vật qua mọi cảnh và
-ghép thành phim. Có thêm Workflow kéo thả, Clone video bằng link và Lồng tiếng lại.
+ghép thành phim. Có thêm Workflow kéo thả, Clone video bằng link, Lồng tiếng lại, **Sửa video bằng câu lệnh**, **kiểm chất lượng tự
+động** và **Kết nối AI Agent** (Claude, Cursor, Codex, n8n… gọi thẳng iMuse).
 
 ![Màn hình Tạo video của iMuse AI](anh/tao-video.jpg)
 
@@ -15,6 +16,9 @@ ghép thành phim. Có thêm Workflow kéo thả, Clone video bằng link và L�
 | 🍎 **Mac chip Apple** (M1 trở lên, macOS 14 Sonoma trở lên) | [**⬇️ Tải iMuse cho Mac**](https://github.com/dienmoc86/iMuse-releases/releases/latest/download/iMuse-Mac.dmg) · iMuse-Mac.dmg · khoảng 225 MB |
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iMuse-releases/releases).
+
+**Bản hiện có:** Windows **1.3.0** (30/11/2026) · Mac **1.1.1**. Các mục ghi *«bản Windows, từ 1.3.0»* bên dưới chưa có trên Mac;
+bản Mac mới sẽ cập nhật sau.
 
 **Máy cần có:** Windows 10/11 64-bit, hoặc Mac chip Apple (M1 trở lên) chạy macOS 14 Sonoma trở lên (Mac chip Intel chưa có bản);
 một trình duyệt nhân Chromium (Windows: [Google Chrome](https://www.google.com/chrome/), Edge có sẵn trong Windows, Brave, Cốc Cốc…,
@@ -84,6 +88,16 @@ trình duyệt, đọc được cả khi không có mạng).
   ảnh tham chiếu `@image1`, `@image2`.
 - **Duyệt ảnh trước**: vẽ ảnh xem trước (lượt ảnh rẻ), ưng ảnh nào mới làm video từ ảnh đó. Video hỏng không tính lượt và tự làm lại.
 - Trang **Chi phí & hiệu quả**: nhập giá mua tài khoản + proxy để biết giá mỗi video và tài khoản nào làm hiệu quả.
+- **Xem trước khi chạy** *(bản Windows, từ 1.3.0)*: trước khi chạy một lô, iMuse báo số lượt sẽ tốn, thời gian ước tính và chia việc cho tài khoản
+  làm ổn định hơn; lô từ 20 mục có một mục chạy thăm dò trước, hỏng thì dừng cả lô kèm lý do thay vì đốt lượt.
+- **Kiểm chất lượng tự động (QC)** *(bản Windows, từ 1.3.0)*: mỗi video / ảnh làm xong được đo thời lượng, độ to âm thanh, khung đen, đứng hình,
+  điểm giống mặt so với ảnh mẫu → **Đạt / Cảnh báo / Không đạt** kèm lý do. Kiểm giống mặt là tuỳ chọn (tải mô hình khoảng 38 MB
+  một lần, chạy ngay trên máy).
+- **Hồ sơ nhân vật** *(bản Windows, từ 1.3.0)*: ngoài ảnh chính diện, thêm **ảnh góc** (tự nạp hoặc để iMuse tự vẽ, mỗi ảnh tốn 1 lượt ảnh) gửi
+  kèm khi tạo, và **khoá trang phục theo từng dự án** để nhân vật mặc đúng một bộ suốt phim.
+- **Phim liền mạch** *(bản Windows, từ 1.3.0)*: câu chuyện đủ cảnh thì tự ghép phim; chọn **chuyển cảnh mềm** (hình và tiếng hoà vào nhau 1 giây,
+  đầu cuối mờ dần) hoặc cắt thẳng. Làm lại một cảnh thì thẻ câu chuyện báo phim đã cũ.
+- **Chi phí theo dự án** *(bản Windows, từ 1.3.0)*: biết mỗi dự án tốn bao nhiêu, xuất CSV theo dự án / tài khoản / ngày.
 
 ### Workflow bảng node — kéo thả là có phim
 
@@ -99,6 +113,9 @@ Dán link **TikTok, YouTube (cả Shorts), Facebook, Instagram…** hoặc chọ
 tách từng cảnh (hình ảnh, lời thoại, chữ trên hình, âm thanh). Sau đó dựng lại y hệt, biến tấu nội dung, hoặc bấm **Làm phiên bản mới**
 để đổi sang **nhân vật khác** hoặc **bối cảnh khác** mà vẫn giữ nhịp và thời lượng từng cảnh.
 
+*Bản Windows, từ 1.3.0:* mỗi cảnh có ảnh đại diện và mốc giây để duyệt, cảnh nào không cần thì bấm **Tạm bỏ cảnh**; bản phân tích tự
+lưu, hôm sau mở lại làm tiếp; «phiên bản mới» lưu thành bản riêng, không đè bản gốc.
+
 ![Clone Video](anh/clone-video.jpg)
 
 ### Lồng tiếng lại — giữ hình, đổi giọng
@@ -106,6 +123,9 @@ tách từng cảnh (hình ảnh, lời thoại, chữ trên hình, âm thanh). 
 AI **tách giọng nói khỏi nhạc nền** ngay trên máy, chép lời từng câu kèm thời gian, dịch sang tiếng Việt / tiếng Anh hoặc viết lại theo
 ý bạn, đọc bằng **giọng khác** (giọng Edge miễn phí; giọng VieNeu và giọng nhân bản khi máy có mở iCast) rồi ghép vào đúng video, giữ
 nguyên nhạc nền gốc. Muốn thay người trong một cảnh: AI xem hình viết prompt, Muse dựng lại cảnh đó với nhân vật của bạn; hoặc chèn ảnh.
+
+*Bản Windows, từ 1.3.0:* giọng mới được **khớp độ dài từng câu** (nhanh / chậm trong khoảng 10 %, không cắt cụt), câu quá dài thì
+gợi ý rút gọn; có **từ điển phát âm** cho tên riêng, từ viết tắt và chọn **sắc thái đọc** cho từng câu.
 
 ![Lồng tiếng lại](anh/long-tieng.jpg)
 
@@ -115,6 +135,39 @@ nguyên nhạc nền gốc. Muốn thay người trong một cảnh: AI xem hìn
   YouTube theo dàn ý.
 - Dán link Shopee / TikTok Shop hoặc ảnh sản phẩm → AI viết 3 cảnh chốt đơn kèm caption bán hàng.
 
+### Thư viện của tôi (bản Windows, từ 1.3.0)
+
+Nơi giữ đồ nghề riêng của bạn: **prompt** hay dùng (xếp danh mục, gắn thẻ, ghim, tìm nhanh, nhập / xuất CSV), **phong cách** và **kiểu
+máy quay** tự đặt, **mẫu workflow** riêng. Xuất tất cả thành một gói `.imuse-pack.json` để chép sang máy khác hoặc chia sẻ cho người
+cùng làm.
+
+### Sửa video bằng câu lệnh (bản Windows, từ 1.3.0)
+
+Có video rồi mà muốn đổi một chỗ? Bấm một video đã xong → **Sửa bằng câu lệnh**, gõ muốn đổi gì — *«đổi nền thành bãi biển lúc hoàng
+hôn»*, *«thay áo thành áo dài đỏ»*, *«bỏ chữ trên hình»*. Muse dựng lại video theo yêu cầu và trả về một **video mới**, bản gốc giữ
+nguyên: người, trang phục, bối cảnh bạn không nhắc tới được giữ, còn chuyển động và góc mặt có thể khác bản gốc đôi chút. Video quay
+sẵn trên máy cũng sửa được: trang *Tạo video* → **Sửa video có sẵn** → kéo file MP4 / MOV / WEBM vào (tối đa 3 phút, file nặng iMuse tự
+nén). Mỗi lần sửa tốn 1 lượt video.
+
+### Kết nối AI Agent (MCP & API) (bản Windows, từ 1.3.0)
+
+Cho **Claude Code, Claude Desktop, Cursor, Codex, VS Code, n8n…** tự tạo ảnh / video bằng tài khoản Muse ngay trong lúc làm dự án.
+
+1. iMuse → **Cài đặt → Kết nối AI Agent** → bật công tắc.
+2. Chọn ứng dụng của bạn rồi bấm **Chép** đoạn cấu hình.
+   - **Claude Code, Cursor, VS Code:** nối bằng **mã ghép 6 số** — không phải chép khoá. Ứng dụng tự mở trang
+     *«… muốn kết nối với iMuse»*, gõ mã 6 số đang hiện trong iMuse rồi bấm **Cho phép kết nối**.
+   - **Claude Desktop, Codex, n8n:** chọn **Dán khoá API**, đoạn cấu hình đã có sẵn khoá.
+3. Nói với agent, ví dụ: *«Dùng iMuse tạo 3 ảnh logo quán cà phê tỉ lệ 1:1 rồi lưu vào thư mục assets của dự án»*.
+
+Agent có 10 lệnh: tình trạng, tạo ảnh, tạo video, ảnh thành video, nối tiếp video, sửa video bằng câu lệnh, xem kết quả (chép file
+thẳng vào dự án), danh sách, ghép phim, dừng. Việc agent gửi chạy chung hàng đợi của iMuse — vẫn **song song nhiều tài khoản** — và
+tính vào lượt Muse như khi bấm tay.
+
+An toàn: chỉ chạy trên máy bạn (127.0.0.1); mỗi ứng dụng một khoá riêng, có **giới hạn video / ảnh mỗi ngày** (mặc định 30 / 100, tự
+sửa được) để agent lỡ chạy lặp cũng không đốt hết lượt; **tạm khoá** hoặc xoá từng ứng dụng bất cứ lúc nào; mục **Agent vừa làm gì**
+ghi lại từng lệnh. n8n gọi qua REST (`POST http://127.0.0.1:8095/api/agent/v1/tools/<lệnh>`).
+
 ## Mẹo
 
 - Mỗi prompt một hành động chính vừa với thời lượng (8 giây ≈ 2–3 nhịp). Lời thoại 18–22 từ mỗi cảnh, viết dạng `Linh says: "…"`.
@@ -122,6 +175,9 @@ nguyên nhạc nền gốc. Muốn thay người trong một cảnh: AI xem hìn
 - Hàng đợi tự tạm dừng khi mọi tài khoản hết lượt; các mục vẫn giữ nguyên, thêm tài khoản rồi bấm *Chạy tiếp*.
 - Lần đầu dùng **Lồng tiếng lại**, iMuse tải mô hình tách giọng khoảng 65 MB (cần mạng, chỉ tải một lần).
 - Link TikTok báo bị chặn: bật VPN rồi thử lại, hoặc tải video về máy rồi chọn file.
+- Muse đôi khi hỏi lại thay vì làm (kể cả hỏi *«người trong ảnh đã đồng ý cho dùng hình chưa»*): bấm *Thử lại* — tài khoản khác thường
+  làm ngay (bản Windows từ 1.3.0 tự làm lại một lần rồi mới báo). iMuse không trả lời thay bạn: chỉ dùng ảnh người thật khi họ đã đồng ý.
+- AI Agent (Claude, Cursor…) nối vào iMuse **đang mở** — mở iMuse trước rồi mới gọi.
 - Thanh **Nhật ký** ở đáy ghi mọi việc iMuse đang làm — bấm *Sao chép* khi cần báo lỗi.
 
 ## Tác giả
@@ -136,4 +192,5 @@ Thấy iMuse hữu ích thì bấm **Mời cà phê** ở thanh bên trái trong
 Repo này chỉ chứa bộ cài và hướng dẫn, không có mã nguồn. iMuse là phần mềm độc lập, không liên kết với Muse; bạn tự chịu trách nhiệm
 tuân thủ điều khoản của Muse và chỉ clone / lồng tiếng video mà bạn có quyền sử dụng. iMuse có kèm [FFmpeg](https://ffmpeg.org)
 (giấy phép GPL), dùng [yt-dlp](https://github.com/yt-dlp/yt-dlp), [ONNX Runtime](https://onnxruntime.ai) và mô hình tách giọng
-UVR-MDX-NET của dự án [Ultimate Vocal Remover](https://github.com/Anjok07/ultimatevocalremovergui).
+UVR-MDX-NET của dự án [Ultimate Vocal Remover](https://github.com/Anjok07/ultimatevocalremovergui). Kiểm giống mặt dùng mô hình YuNet
+và SFace của [OpenCV Zoo](https://github.com/opencv/opencv_zoo), chỉ tải về khi bạn bật.
