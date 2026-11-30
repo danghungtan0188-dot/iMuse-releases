@@ -1,6 +1,6 @@
 # iMuse AI
 
-Phần mềm làm **video và ảnh hàng loạt** bằng tài khoản Muse cho **Windows** và **Mac** (chip Apple). Miễn phí, làm cho người Việt.
+Phần mềm làm **video và ảnh hàng loạt** bằng tài khoản Muse cho **Windows** và **Mac** (chip Apple và chip Intel). Miễn phí, làm cho người Việt.
 
 Dán danh sách prompt, iMuse chia việc cho nhiều tài khoản chạy song song, tự tải video về máy, giữ nguyên mặt nhân vật qua mọi cảnh và
 ghép thành phim. Có thêm Workflow kéo thả, Clone video bằng link, Lồng tiếng lại, **Sửa video bằng câu lệnh**, **kiểm chất lượng tự
@@ -14,14 +14,19 @@ ghép thành phim. Có thêm Workflow kéo thả, Clone video bằng link, Lồn
 |---|---|
 | 🪟 **Windows 10 / 11** (64-bit) | [**⬇️ Tải iMuse cho Windows**](https://github.com/dienmoc86/iMuse-releases/releases/latest/download/iMuse-Setup.exe) · iMuse-Setup.exe · khoảng 180 MB |
 | 🍎 **Mac chip Apple** (M1 trở lên, macOS 14 Sonoma trở lên) | [**⬇️ Tải iMuse cho Mac**](https://github.com/dienmoc86/iMuse-releases/releases/latest/download/iMuse-Mac.dmg) · iMuse-Mac.dmg · khoảng 225 MB |
+| 💻 **Mac chip Intel** (macOS 13.4 Ventura trở lên) | [**⬇️ Tải iMuse cho Mac Intel**](https://github.com/dienmoc86/iMuse-releases/releases/latest/download/iMuse-Mac-Intel.dmg) · iMuse-Mac-Intel.dmg · khoảng 220 MB |
+
+Không biết Mac của mình chip gì: bấm quả táo  ở góc trên bên trái màn hình → **Giới thiệu về máy Mac này**. Thấy dòng **Chip** (Apple M1, M2, M3…)
+là chip Apple; thấy dòng **Bộ xử lý** (Intel Core i5, i7…) là chip Intel.
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iMuse-releases/releases).
 
-**Bản hiện có:** **1.3.1** (30/11/2026) cho cả Windows và Mac. Bản 1.3.1 sửa lỗi của 1.3.0: trang *Lồng tiếng lại* báo
+**Bản hiện có:** **1.3.1** (30/11/2026) cho Windows, Mac chip Apple và Mac chip Intel (bản Intel có từ 01/12/2026). Bản 1.3.1 sửa lỗi của 1.3.0: trang *Lồng tiếng lại* báo
 «Application error» khi mở dự án đã xuất video từ bản 1.1.x — đang dùng 1.3.0 thì tải lại và cài đè (Mac: kéo vào Applications,
 chọn **Thay thế**).
 
-**Máy cần có:** Windows 10/11 64-bit, hoặc Mac chip Apple (M1 trở lên) chạy macOS 14 Sonoma trở lên (Mac chip Intel chưa có bản);
+**Máy cần có:** Windows 10/11 64-bit, Mac chip Apple (M1 trở lên) chạy macOS 14 Sonoma trở lên, hoặc Mac chip Intel chạy macOS 13.4
+Ventura trở lên;
 một trình duyệt nhân Chromium (Windows: [Google Chrome](https://www.google.com/chrome/), Edge có sẵn trong Windows, Brave, Cốc Cốc…,
 hoặc tải Chromium riêng ngay trong iMuse; Mac: [Google Chrome](https://www.google.com/chrome/)), RAM 8 GB trở lên (mỗi tài khoản chạy
 cùng lúc là một cửa sổ trình duyệt, tốn khoảng 0,5–1 GB RAM; máy 16 GB chạy thoải mái 4–6 tài khoản).
@@ -36,7 +41,7 @@ cùng lúc là một cửa sổ trình duyệt, tốn khoảng 0,5–1 GB RAM; m
 
 ### Cài đặt trên Mac
 
-1. Mở file `iMuse-Mac.dmg`, kéo biểu tượng **iMuse AI** thả vào thư mục **Applications** ngay bên cạnh, rồi đẩy ổ đĩa *iMuse AI* ra.
+1. Mở file `iMuse-Mac.dmg` (Mac chip Intel: `iMuse-Mac-Intel.dmg`), kéo biểu tượng **iMuse AI** thả vào thư mục **Applications** ngay bên cạnh, rồi đẩy ổ đĩa *iMuse AI* ra.
 2. Mở **iMuse AI** trong Launchpad (hoặc Finder → Applications).
 3. Lần đầu mở, macOS báo *"Apple không thể xác minh iMuse AI…"*: bấm **Xong** (đừng bấm *Chuyển vào Thùng rác*), mở
    **Cài đặt hệ thống → Quyền riêng tư & Bảo mật**, kéo xuống dưới cùng, ở dòng *"iMuse AI đã bị chặn…"* bấm **Vẫn mở** → nhập mật
