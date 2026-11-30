@@ -17,9 +17,9 @@ ghép thành phim. Có thêm Workflow kéo thả, Clone video bằng link, Lồn
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iMuse-releases/releases).
 
-**Bản hiện có:** Windows **1.3.1** (30/11/2026) · Mac **1.3.0**. Bản 1.3.1 sửa lỗi của 1.3.0: trang *Lồng tiếng lại* báo
-«Application error» khi mở dự án đã xuất video từ bản 1.1.x — đang dùng 1.3.0 trên Windows thì tải lại và cài đè. Bản Mac 1.3.1
-sẽ cập nhật sau.
+**Bản hiện có:** **1.3.1** (30/11/2026) cho cả Windows và Mac. Bản 1.3.1 sửa lỗi của 1.3.0: trang *Lồng tiếng lại* báo
+«Application error» khi mở dự án đã xuất video từ bản 1.1.x — đang dùng 1.3.0 thì tải lại và cài đè (Mac: kéo vào Applications,
+chọn **Thay thế**).
 
 **Máy cần có:** Windows 10/11 64-bit, hoặc Mac chip Apple (M1 trở lên) chạy macOS 14 Sonoma trở lên (Mac chip Intel chưa có bản);
 một trình duyệt nhân Chromium (Windows: [Google Chrome](https://www.google.com/chrome/), Edge có sẵn trong Windows, Brave, Cốc Cốc…,
