@@ -22,8 +22,8 @@ là chip Apple; thấy dòng **Bộ xử lý** (Intel Core i5, i7…) là chip I
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iMuse-releases/releases).
 
-**Bản hiện có:** Windows **1.4.0** (02/12/2026) — mới: **Phim từ ảnh** và **VPN của iMuse** (xem bên dưới). Mac chip Apple và Mac
-chip Intel: **1.3.1** (30/11/2026; bản Intel có từ 01/12/2026). Bản 1.3.1 sửa lỗi của 1.3.0: trang *Lồng tiếng lại* báo
+**Bản hiện có:** Windows và Mac chip Apple **1.4.0** (Windows 02/12/2026, Mac 03/12/2026) — mới: **Phim từ ảnh** và **VPN của
+iMuse** (xem bên dưới). Mac chip Intel: **1.3.1** (01/12/2026). Bản 1.3.1 sửa lỗi của 1.3.0: trang *Lồng tiếng lại* báo
 «Application error» khi mở dự án đã xuất video từ bản 1.1.x — đang dùng 1.3.0 thì tải lại và cài đè (Mac: kéo vào Applications,
 chọn **Thay thế**).
 
@@ -107,7 +107,7 @@ trình duyệt, đọc được cả khi không có mạng).
   đầu cuối mờ dần) hoặc cắt thẳng. Làm lại một cảnh thì thẻ câu chuyện báo phim đã cũ.
 - **Chi phí theo dự án** *(từ 1.3.0)*: biết mỗi dự án tốn bao nhiêu, xuất CSV theo dự án / tài khoản / ngày.
 
-### Phim từ ảnh — khi Muse không cho làm video (bản Windows, từ 1.4.0)
+### Phim từ ảnh — khi Muse không cho làm video (Windows và Mac chip Apple, từ 1.4.0)
 
 Muse có lúc từ chối tạo **video** (báo *«không khả dụng ở khu vực / quốc gia của bạn»*) nhưng vẫn vẽ **ảnh**. Khi đó câu chuyện vẫn ra
 phim: *Trợ lý kịch bản* → tab **Câu chuyện & phim** → khối **Phim từ ảnh** trên thẻ câu chuyện.
@@ -123,7 +123,7 @@ phim: *Trợ lý kịch bản* → tab **Câu chuyện & phim** → khối **Phi
 
 ![Phim từ ảnh: Muse vẽ ảnh từng cảnh, iMuse dựng phim có giọng đọc và phụ đề](anh/phim-tu-anh.jpg)
 
-### VPN của iMuse (bản Windows, từ 1.4.0)
+### VPN của iMuse (Windows và Mac chip Apple, từ 1.4.0)
 
 Trang *Tài khoản Muse* → **VPN của iMuse** → chọn file cấu hình WireGuard (`.conf`) do nhà cung cấp VPN của bạn cấp → bật công tắc.
 iMuse nối VPN ngay trong phần mềm, báo IP và nước đang ra mạng, và **chỉ cho cửa sổ Muse đi qua** (các tài khoản không có proxy riêng) —
