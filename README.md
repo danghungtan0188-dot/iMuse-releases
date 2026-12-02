@@ -22,8 +22,9 @@ là chip Apple; thấy dòng **Bộ xử lý** (Intel Core i5, i7…) là chip I
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iMuse-releases/releases).
 
-**Bản hiện có:** Windows và Mac chip Apple **1.4.0** (Windows 02/12/2026, Mac 03/12/2026) — mới: **Phim từ ảnh** và **VPN của
-iMuse** (xem bên dưới). Mac chip Intel: **1.3.1** (01/12/2026). Bản 1.3.1 sửa lỗi của 1.3.0: trang *Lồng tiếng lại* báo
+**Bản hiện có:** Windows **1.4.1** (03/12/2026) — mới: chạy song song **tới 50 tài khoản** và tự đổi tài khoản khi Muse chặn
+video ở một vài tài khoản (xem bên dưới). Mac chip Apple **1.4.0** (03/12/2026). Từ 1.4.0 (Windows và Mac chip Apple) có **Phim từ
+ảnh** và **VPN của iMuse**. Mac chip Intel: **1.3.1** (01/12/2026). Bản 1.3.1 sửa lỗi của 1.3.0: trang *Lồng tiếng lại* báo
 «Application error» khi mở dự án đã xuất video từ bản 1.1.x — đang dùng 1.3.0 thì tải lại và cài đè (Mac: kéo vào Applications,
 chọn **Thay thế**).
 
@@ -72,7 +73,8 @@ Kích hoạt của **chính máy này**.
 
 1. **Thêm tài khoản Muse** — trang *Tài khoản Muse* → *Thêm tài khoản*: dán cookie nhiều tài khoản một lần, hoặc *Đăng nhập tay* trong
    cửa sổ trình duyệt riêng. Mỗi tài khoản dùng được mạng máy / VPN hoặc một proxy riêng; bấm *Kiểm tra IP* để xem tài khoản đang ra mạng
-   bằng IP nước nào. Đặt số tài khoản chạy cùng lúc ở ô *Chạy song song* (tối đa 12).
+   bằng IP nước nào. Đặt số tài khoản chạy cùng lúc ở ô *Chạy song song* (bản Windows tối đa 50 — iMuse ghi mức nên dùng theo RAM của
+   máy; bản Mac tối đa 12).
 2. **Thêm khoá Gemini (miễn phí)** — *Cài đặt* → *AI viết kịch bản*, lấy khoá ở [aistudio.google.com](https://aistudio.google.com/apikey).
    Khoá dùng cho Trợ lý kịch bản, Shopee AFF, Clone Video, Lồng tiếng lại và AI nhìn ảnh nhân vật. Muse không cần khoá này để làm video.
 3. **Tạo nhân vật** — trang *Nhân vật* → thêm ảnh chính diện. Prompt nhắc đúng tên nhân vật (VD: *Linh mặc áo dài trắng…*) là iMuse
@@ -88,7 +90,8 @@ trình duyệt, đọc được cả khi không có mạng).
 ### Tạo video & ảnh hàng loạt, nhiều tài khoản chạy song song
 
 - Mỗi dòng prompt một video hoặc một ảnh; hàng đợi chạy nền, tự tải kết quả về máy; lọc, tìm, tạo lại mục lỗi, tải cả lô thành `.zip`.
-- Tới **12 tài khoản làm cùng lúc**. Tài khoản hết lượt, bị đăng xuất, quá giờ hay Muse trục trặc là tự chuyển sang tài khoản khác.
+- Tới **50 tài khoản làm cùng lúc** (bản Windows từ 1.4.1; bản Mac tới 12): iMuse gợi ý số nên chạy theo RAM và số nhân của máy, máy
+  cạn RAM thì tự tạm ngừng mở thêm. Tài khoản hết lượt, bị đăng xuất, quá giờ hay Muse trục trặc là tự chuyển sang tài khoản khác.
 - **Chọn trình duyệt chạy Muse** (bản Windows): Chrome, Edge, Brave, Cốc Cốc, Opera, Vivaldi… iMuse tự dò; thêm bản portable theo đường
   dẫn, hoặc tải **Chromium riêng** một lần bấm. Mỗi tài khoản một trình duyệt riêng, đổi không phải đăng nhập lại. Cửa sổ khi chạy:
   hiện, thu nhỏ hoặc **ẩn hẳn** (không chiếm thanh tác vụ).
@@ -210,8 +213,9 @@ ghi lại từng lệnh. n8n gọi qua REST (`POST http://127.0.0.1:8095/api/age
 - Lần đầu dùng **Lồng tiếng lại**, iMuse tải mô hình tách giọng khoảng 65 MB (cần mạng, chỉ tải một lần).
 - Link TikTok báo bị chặn: bật VPN rồi thử lại, hoặc tải video về máy rồi chọn file.
 - Muse báo *«không khả dụng ở khu vực / quốc gia của bạn»* khi tạo video: đó là Muse chặn theo khu vực, không phải lỗi trình duyệt hay
-  iMuse. Từ 1.4.0 iMuse dừng mục đó ngay, không đổi tài khoản đốt lượt — dùng VPN / proxy ở nước Muse đã mở, tài khoản đăng ký ở
-  nước đã mở, hoặc làm **Phim từ ảnh**.
+  iMuse. Muse chặn theo **từng tài khoản** (cùng một mạng, có tài khoản vẫn làm được): từ 1.4.1 (bản Windows) iMuse tự chuyển mục
+  sang tài khoản khác và tạm không giao video cho tài khoản bị chặn trong 24 giờ (cột *Video* ghi *«chặn khu vực»*). Hết tài khoản làm
+  được thì dùng VPN / proxy ở nước Muse đã mở, tài khoản đăng ký ở nước đã mở, hoặc làm **Phim từ ảnh**.
 - Muse đôi khi hỏi lại thay vì làm (kể cả hỏi *«người trong ảnh đã đồng ý cho dùng hình chưa»*): bấm *Thử lại* — tài khoản khác thường
   làm ngay (từ 1.3.0 iMuse tự làm lại một lần rồi mới báo). iMuse không trả lời thay bạn: chỉ dùng ảnh người thật khi họ đã đồng ý.
 - AI Agent (Claude, Cursor…) nối vào iMuse **đang mở** — mở iMuse trước rồi mới gọi.
