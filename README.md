@@ -4,7 +4,8 @@ Phần mềm làm **video và ảnh hàng loạt** bằng tài khoản Muse cho 
 
 Dán danh sách prompt, iMuse chia việc cho nhiều tài khoản chạy song song, tự tải video về máy, giữ nguyên mặt nhân vật qua mọi cảnh và
 ghép thành phim. Có thêm Workflow kéo thả, Clone video bằng link, Lồng tiếng lại, **Sửa video bằng câu lệnh**, **kiểm chất lượng tự
-động** và **Kết nối AI Agent** (Claude, Cursor, Codex, n8n… gọi thẳng iMuse).
+động**, **Kết nối AI Agent** (Claude, Cursor, Codex, n8n… gọi thẳng iMuse) và **Phim từ ảnh** — Muse không cho tạo video thì vẫn ra
+phim từ ảnh Muse vẽ.
 
 ![Màn hình Tạo video của iMuse AI](anh/tao-video.jpg)
 
@@ -21,7 +22,8 @@ là chip Apple; thấy dòng **Bộ xử lý** (Intel Core i5, i7…) là chip I
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iMuse-releases/releases).
 
-**Bản hiện có:** **1.3.1** (30/11/2026) cho Windows, Mac chip Apple và Mac chip Intel (bản Intel có từ 01/12/2026). Bản 1.3.1 sửa lỗi của 1.3.0: trang *Lồng tiếng lại* báo
+**Bản hiện có:** Windows **1.4.0** (02/12/2026) — mới: **Phim từ ảnh** và **VPN của iMuse** (xem bên dưới). Mac chip Apple và Mac
+chip Intel: **1.3.1** (30/11/2026; bản Intel có từ 01/12/2026). Bản 1.3.1 sửa lỗi của 1.3.0: trang *Lồng tiếng lại* báo
 «Application error» khi mở dự án đã xuất video từ bản 1.1.x — đang dùng 1.3.0 thì tải lại và cài đè (Mac: kéo vào Applications,
 chọn **Thay thế**).
 
@@ -105,6 +107,32 @@ trình duyệt, đọc được cả khi không có mạng).
   đầu cuối mờ dần) hoặc cắt thẳng. Làm lại một cảnh thì thẻ câu chuyện báo phim đã cũ.
 - **Chi phí theo dự án** *(từ 1.3.0)*: biết mỗi dự án tốn bao nhiêu, xuất CSV theo dự án / tài khoản / ngày.
 
+### Phim từ ảnh — khi Muse không cho làm video (bản Windows, từ 1.4.0)
+
+Muse có lúc từ chối tạo **video** (báo *«không khả dụng ở khu vực / quốc gia của bạn»*) nhưng vẫn vẽ **ảnh**. Khi đó câu chuyện vẫn ra
+phim: *Trợ lý kịch bản* → tab **Câu chuyện & phim** → khối **Phim từ ảnh** trên thẻ câu chuyện.
+
+1. **Vẽ ảnh cho N cảnh** — Muse vẽ một ảnh cho mỗi cảnh, giữ đúng nhân vật theo hồ sơ. Mỗi cảnh tốn **1 lượt ảnh**, không tốn lượt video.
+2. **Dựng phim từ ảnh** — iMuse cho ảnh chuyển động theo kiểu máy quay của cảnh (đẩy vào, lia ngang, kéo lên…), đọc câu thoại bằng
+   giọng Việt (tự chọn giọng nam / nữ theo nhân vật, hoặc chọn giọng Edge, giọng iCast, cả giọng nhân bản), chèn **phụ đề tiếng Việt**
+   và ghép phim theo kiểu chuyển cảnh bạn chọn. Dựng phim không tốn lượt.
+3. **Tải phim** hoặc **Tải từng cảnh (.zip)** để đăng lẻ. Cảnh nào đã có video Muse thì phim dùng luôn video đó; ảnh một cảnh chưa ưng
+   thì bấm vào ảnh → *Tạo lại* rồi dựng lại.
+
+Đây là ảnh chuyển động nhẹ (zoom, lia), nhân vật không cử động như video Muse.
+
+![Phim từ ảnh: Muse vẽ ảnh từng cảnh, iMuse dựng phim có giọng đọc và phụ đề](anh/phim-tu-anh.jpg)
+
+### VPN của iMuse (bản Windows, từ 1.4.0)
+
+Trang *Tài khoản Muse* → **VPN của iMuse** → chọn file cấu hình WireGuard (`.conf`) do nhà cung cấp VPN của bạn cấp → bật công tắc.
+iMuse nối VPN ngay trong phần mềm, báo IP và nước đang ra mạng, và **chỉ cho cửa sổ Muse đi qua** (các tài khoản không có proxy riêng) —
+mạng của cả máy không đổi, không cần quyền quản trị. VPN không nối được thì cửa sổ Muse bị giữ lại chứ không lén ra mạng máy. Khoá
+trong file được lưu mã hoá trên máy; lần đầu bật, iMuse tải bộ chạy VPN khoảng 4 MB.
+
+Lưu ý: Muse có thể chặn theo khu vực **đăng ký của tài khoản** chứ không theo IP — khi đó bật VPN vẫn bị báo không khả dụng; dùng tài
+khoản đăng ký ở nước Muse đã mở, hoặc làm Phim từ ảnh. Đừng bật / tắt VPN liên tục: tài khoản đổi nước qua lại dễ bị soát lại đăng nhập.
+
 ### Workflow bảng node — kéo thả là có phim
 
 Kéo các khối **Nhân vật · Ảnh tham chiếu · Tạo ảnh · Tạo video · Ghép phim** lên bảng rồi nối dây: cảnh sau mở đầu bằng khung cuối cảnh
@@ -181,6 +209,9 @@ ghi lại từng lệnh. n8n gọi qua REST (`POST http://127.0.0.1:8095/api/age
 - Hàng đợi tự tạm dừng khi mọi tài khoản hết lượt; các mục vẫn giữ nguyên, thêm tài khoản rồi bấm *Chạy tiếp*.
 - Lần đầu dùng **Lồng tiếng lại**, iMuse tải mô hình tách giọng khoảng 65 MB (cần mạng, chỉ tải một lần).
 - Link TikTok báo bị chặn: bật VPN rồi thử lại, hoặc tải video về máy rồi chọn file.
+- Muse báo *«không khả dụng ở khu vực / quốc gia của bạn»* khi tạo video: đó là Muse chặn theo khu vực, không phải lỗi trình duyệt hay
+  iMuse. Từ 1.4.0 iMuse dừng mục đó ngay, không đổi tài khoản đốt lượt — dùng VPN / proxy ở nước Muse đã mở, tài khoản đăng ký ở
+  nước đã mở, hoặc làm **Phim từ ảnh**.
 - Muse đôi khi hỏi lại thay vì làm (kể cả hỏi *«người trong ảnh đã đồng ý cho dùng hình chưa»*): bấm *Thử lại* — tài khoản khác thường
   làm ngay (từ 1.3.0 iMuse tự làm lại một lần rồi mới báo). iMuse không trả lời thay bạn: chỉ dùng ảnh người thật khi họ đã đồng ý.
 - AI Agent (Claude, Cursor…) nối vào iMuse **đang mở** — mở iMuse trước rồi mới gọi.
