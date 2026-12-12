@@ -22,11 +22,11 @@ là chip Apple; thấy dòng **Bộ xử lý** (Intel Core i5, i7…) là chip I
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iMuse-releases/releases).
 
-**Bản hiện có:** Windows **1.4.2** (12/12/2026) — sửa lỗi Muse làm xong video rồi mà iMuse cứ ghi «Muse đang làm», bắt làm lại rồi
-báo lỗi (Muse vừa đổi trang web); **đang dùng bản cũ thì nên tải lại và cài đè ngay**. Mac chip Apple **1.4.1** (03/12/2026), chưa có
-phần sửa này. Từ 1.4.1 (Windows và Mac chip Apple) chạy song song **tới 50 tài khoản** và tự đổi tài khoản
+**Bản hiện có:** Windows và Mac chip Apple **1.4.2** (12/12/2026) — sửa lỗi Muse làm xong video rồi mà iMuse cứ ghi «Muse đang làm», bắt làm lại rồi
+báo lỗi (Muse vừa đổi trang web); **đang dùng bản cũ thì nên tải lại và cài đè ngay**. Từ 1.4.1 (Windows và Mac chip Apple) chạy song song **tới 50 tài khoản** và tự đổi tài khoản
 khi Muse chặn video ở một vài tài khoản (xem bên dưới). Từ 1.4.0 (Windows và Mac chip Apple) có **Phim từ
-ảnh** và **VPN của iMuse**. Mac chip Intel: **1.3.1** (01/12/2026). Bản 1.3.1 sửa lỗi của 1.3.0: trang *Lồng tiếng lại* báo
+ảnh** và **VPN của iMuse**. Mac chip Intel: **1.3.1** (01/12/2026), chưa có
+phần sửa của 1.4.2. Bản 1.3.1 sửa lỗi của 1.3.0: trang *Lồng tiếng lại* báo
 «Application error» khi mở dự án đã xuất video từ bản 1.1.x — đang dùng 1.3.0 thì tải lại và cài đè (Mac: kéo vào Applications,
 chọn **Thay thế**).
 
@@ -218,7 +218,8 @@ ghi lại từng lệnh. n8n gọi qua REST (`POST http://127.0.0.1:8095/api/age
   iMuse. Muse chặn theo **từng tài khoản** (cùng một mạng, có tài khoản vẫn làm được): từ 1.4.1 (Windows và Mac chip Apple) iMuse tự chuyển mục
   sang tài khoản khác và tạm không giao video cho tài khoản bị chặn trong 24 giờ (cột *Video* ghi *«chặn khu vực»*). Hết tài khoản làm
   được thì dùng VPN / proxy ở nước Muse đã mở, tài khoản đăng ký ở nước đã mở, hoặc làm **Phim từ ảnh**.
-- Trên trang Muse đã có video mà iMuse vẫn ghi *«Muse đang làm»* rồi báo lỗi: bạn đang dùng bản Windows cũ — tải **1.4.2** và cài đè.
+- Trên trang Muse đã có video mà iMuse vẫn ghi *«Muse đang làm»* rồi báo lỗi: bạn đang dùng bản cũ — tải **1.4.2** (Windows, Mac chip
+  Apple) và cài đè; bản Mac chip Intel chưa có phần sửa này.
   Trước khi bấm *Thử lại* các cảnh lỗi cũ (tốn thêm lượt), mở cửa sổ Muse xem video đã có trong khung chat chưa.
 - Muse đôi khi hỏi lại thay vì làm (kể cả hỏi *«người trong ảnh đã đồng ý cho dùng hình chưa»*): bấm *Thử lại* — tài khoản khác thường
   làm ngay (từ 1.3.0 iMuse tự làm lại một lần rồi mới báo). iMuse không trả lời thay bạn: chỉ dùng ảnh người thật khi họ đã đồng ý.
