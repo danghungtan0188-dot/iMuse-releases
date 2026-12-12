@@ -22,11 +22,11 @@ là chip Apple; thấy dòng **Bộ xử lý** (Intel Core i5, i7…) là chip I
 
 Mọi phiên bản và ghi chú thay đổi: mục [Releases](https://github.com/dienmoc86/iMuse-releases/releases).
 
-**Bản hiện có:** Windows và Mac chip Apple **1.4.2** (12/12/2026) — sửa lỗi Muse làm xong video rồi mà iMuse cứ ghi «Muse đang làm», bắt làm lại rồi
-báo lỗi (Muse vừa đổi trang web); **đang dùng bản cũ thì nên tải lại và cài đè ngay**. Từ 1.4.1 (Windows và Mac chip Apple) chạy song song **tới 50 tài khoản** và tự đổi tài khoản
-khi Muse chặn video ở một vài tài khoản (xem bên dưới). Từ 1.4.0 (Windows và Mac chip Apple) có **Phim từ
-ảnh** và **VPN của iMuse**. Mac chip Intel: **1.3.1** (01/12/2026), chưa có
-phần sửa của 1.4.2. Bản 1.3.1 sửa lỗi của 1.3.0: trang *Lồng tiếng lại* báo
+**Bản hiện có:** Windows, Mac chip Apple và Mac chip Intel đều là **1.4.2** (12/12/2026) — sửa lỗi Muse làm xong video rồi mà iMuse cứ ghi «Muse đang làm», bắt làm lại rồi
+báo lỗi (Muse vừa đổi trang web); **đang dùng bản cũ thì nên tải lại và cài đè ngay**. Từ 1.4.1 chạy song song **tới 50 tài khoản** và tự đổi tài khoản
+khi Muse chặn video ở một vài tài khoản (xem bên dưới). Từ 1.4.0 có **Phim từ
+ảnh** và **VPN của iMuse**. Mac chip Intel lên thẳng
+từ 1.3.1 nên bản 1.4.2 có đủ các phần này. Bản 1.3.1 sửa lỗi của 1.3.0: trang *Lồng tiếng lại* báo
 «Application error» khi mở dự án đã xuất video từ bản 1.1.x — đang dùng 1.3.0 thì tải lại và cài đè (Mac: kéo vào Applications,
 chọn **Thay thế**).
 
@@ -75,8 +75,8 @@ Kích hoạt của **chính máy này**.
 
 1. **Thêm tài khoản Muse** — trang *Tài khoản Muse* → *Thêm tài khoản*: dán cookie nhiều tài khoản một lần, hoặc *Đăng nhập tay* trong
    cửa sổ trình duyệt riêng. Mỗi tài khoản dùng được mạng máy / VPN hoặc một proxy riêng; bấm *Kiểm tra IP* để xem tài khoản đang ra mạng
-   bằng IP nước nào. Đặt số tài khoản chạy cùng lúc ở ô *Chạy song song* (Windows và Mac chip Apple tối đa 50 — iMuse ghi mức nên dùng theo RAM của
-   máy; bản Mac chip Intel tối đa 12).
+   bằng IP nước nào. Đặt số tài khoản chạy cùng lúc ở ô *Chạy song song* (tối đa 50 — iMuse ghi mức nên dùng theo RAM của
+   máy).
 2. **Thêm khoá Gemini (miễn phí)** — *Cài đặt* → *AI viết kịch bản*, lấy khoá ở [aistudio.google.com](https://aistudio.google.com/apikey).
    Khoá dùng cho Trợ lý kịch bản, Shopee AFF, Clone Video, Lồng tiếng lại và AI nhìn ảnh nhân vật. Muse không cần khoá này để làm video.
 3. **Tạo nhân vật** — trang *Nhân vật* → thêm ảnh chính diện. Prompt nhắc đúng tên nhân vật (VD: *Linh mặc áo dài trắng…*) là iMuse
@@ -92,7 +92,7 @@ trình duyệt, đọc được cả khi không có mạng).
 ### Tạo video & ảnh hàng loạt, nhiều tài khoản chạy song song
 
 - Mỗi dòng prompt một video hoặc một ảnh; hàng đợi chạy nền, tự tải kết quả về máy; lọc, tìm, tạo lại mục lỗi, tải cả lô thành `.zip`.
-- Tới **50 tài khoản làm cùng lúc** (Windows và Mac chip Apple từ 1.4.1; Mac chip Intel tới 12): iMuse gợi ý số nên chạy theo RAM và số nhân của máy, máy
+- Tới **50 tài khoản làm cùng lúc** (từ 1.4.1; Mac chip Intel từ 1.4.2): iMuse gợi ý số nên chạy theo RAM và số nhân của máy, máy
   cạn RAM thì tự tạm ngừng mở thêm. Tài khoản hết lượt, bị đăng xuất, quá giờ hay Muse trục trặc là tự chuyển sang tài khoản khác.
 - **Chọn trình duyệt chạy Muse** (bản Windows): Chrome, Edge, Brave, Cốc Cốc, Opera, Vivaldi… iMuse tự dò; thêm bản portable theo đường
   dẫn, hoặc tải **Chromium riêng** một lần bấm. Mỗi tài khoản một trình duyệt riêng, đổi không phải đăng nhập lại. Cửa sổ khi chạy:
@@ -112,7 +112,7 @@ trình duyệt, đọc được cả khi không có mạng).
   đầu cuối mờ dần) hoặc cắt thẳng. Làm lại một cảnh thì thẻ câu chuyện báo phim đã cũ.
 - **Chi phí theo dự án** *(từ 1.3.0)*: biết mỗi dự án tốn bao nhiêu, xuất CSV theo dự án / tài khoản / ngày.
 
-### Phim từ ảnh — khi Muse không cho làm video (Windows và Mac chip Apple, từ 1.4.0)
+### Phim từ ảnh — khi Muse không cho làm video (từ 1.4.0; Mac chip Intel từ 1.4.2)
 
 Muse có lúc từ chối tạo **video** (báo *«không khả dụng ở khu vực / quốc gia của bạn»*) nhưng vẫn vẽ **ảnh**. Khi đó câu chuyện vẫn ra
 phim: *Trợ lý kịch bản* → tab **Câu chuyện & phim** → khối **Phim từ ảnh** trên thẻ câu chuyện.
@@ -128,7 +128,7 @@ phim: *Trợ lý kịch bản* → tab **Câu chuyện & phim** → khối **Phi
 
 ![Phim từ ảnh: Muse vẽ ảnh từng cảnh, iMuse dựng phim có giọng đọc và phụ đề](anh/phim-tu-anh.jpg)
 
-### VPN của iMuse (Windows và Mac chip Apple, từ 1.4.0)
+### VPN của iMuse (từ 1.4.0; Mac chip Intel từ 1.4.2)
 
 Trang *Tài khoản Muse* → **VPN của iMuse** → chọn file cấu hình WireGuard (`.conf`) do nhà cung cấp VPN của bạn cấp → bật công tắc.
 iMuse nối VPN ngay trong phần mềm, báo IP và nước đang ra mạng, và **chỉ cho cửa sổ Muse đi qua** (các tài khoản không có proxy riêng) —
@@ -215,11 +215,11 @@ ghi lại từng lệnh. n8n gọi qua REST (`POST http://127.0.0.1:8095/api/age
 - Lần đầu dùng **Lồng tiếng lại**, iMuse tải mô hình tách giọng khoảng 65 MB (cần mạng, chỉ tải một lần).
 - Link TikTok báo bị chặn: bật VPN rồi thử lại, hoặc tải video về máy rồi chọn file.
 - Muse báo *«không khả dụng ở khu vực / quốc gia của bạn»* khi tạo video: đó là Muse chặn theo khu vực, không phải lỗi trình duyệt hay
-  iMuse. Muse chặn theo **từng tài khoản** (cùng một mạng, có tài khoản vẫn làm được): từ 1.4.1 (Windows và Mac chip Apple) iMuse tự chuyển mục
+  iMuse. Muse chặn theo **từng tài khoản** (cùng một mạng, có tài khoản vẫn làm được): từ 1.4.1 (Mac chip Intel từ 1.4.2) iMuse tự chuyển mục
   sang tài khoản khác và tạm không giao video cho tài khoản bị chặn trong 24 giờ (cột *Video* ghi *«chặn khu vực»*). Hết tài khoản làm
   được thì dùng VPN / proxy ở nước Muse đã mở, tài khoản đăng ký ở nước đã mở, hoặc làm **Phim từ ảnh**.
-- Trên trang Muse đã có video mà iMuse vẫn ghi *«Muse đang làm»* rồi báo lỗi: bạn đang dùng bản cũ — tải **1.4.2** (Windows, Mac chip
-  Apple) và cài đè; bản Mac chip Intel chưa có phần sửa này.
+- Trên trang Muse đã có video mà iMuse vẫn ghi *«Muse đang làm»* rồi báo lỗi: bạn đang dùng bản cũ — tải **1.4.2** và cài đè (có cho
+  Windows, Mac chip Apple và Mac chip Intel).
   Trước khi bấm *Thử lại* các cảnh lỗi cũ (tốn thêm lượt), mở cửa sổ Muse xem video đã có trong khung chat chưa.
 - Muse đôi khi hỏi lại thay vì làm (kể cả hỏi *«người trong ảnh đã đồng ý cho dùng hình chưa»*): bấm *Thử lại* — tài khoản khác thường
   làm ngay (từ 1.3.0 iMuse tự làm lại một lần rồi mới báo). iMuse không trả lời thay bạn: chỉ dùng ảnh người thật khi họ đã đồng ý.
